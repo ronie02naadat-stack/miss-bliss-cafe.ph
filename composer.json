@@ -1,0 +1,7 @@
+{
+  "name": "mistblisscafe/mistbliss",
+  "description": "Mist & Bliss Cafe POS",
+  "require": {
+    "phpmailer/phpmailer": "^6.8"
+  }
+}
